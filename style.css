@@ -84,3 +84,18 @@ h2 { font-size: clamp(3.15rem, 6vw, 6.5rem); letter-spacing: -.012em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.performances { display: block; border-bottom: 1px solid #19181730; }
+.performances h3 { margin: 1.5rem 0 .45rem; color: var(--red); font: 800 2.25rem/1 var(--display); }
+.table-scroll { overflow-x: auto; }
+.table-scroll:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.performances table { width: 100%; min-width: 39rem; border-collapse: collapse; text-align: left; }
+.performances thead { background: var(--red); color: var(--paper); }
+.performances th, .performances td { padding: .8rem 1rem; vertical-align: top; }
+.performances tbody tr { border-bottom: 1px solid #19181730; }
+.performances tbody tr:nth-child(even) { background: #19181708; }
+.performances td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 500px) {
+  header.masthead { flex-wrap: wrap; }
+  header nav { flex-wrap: wrap; }
+}
