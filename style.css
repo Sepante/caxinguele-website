@@ -25,7 +25,6 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
   border-bottom: 1px solid #ffffff24;
 }
 .brand { display: inline-flex; gap: .65rem; align-items: center; text-decoration: none; font: 800 1rem/.9 var(--display); text-transform: uppercase; }
-.brand img, .rings img { border-radius: 50%; clip-path: circle(49%); }
 nav { display: flex; gap: clamp(.85rem, 3vw, 2.8rem); align-items: center; }
 nav a { font-size: .85rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: .3em; }
