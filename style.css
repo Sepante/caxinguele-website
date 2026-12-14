@@ -132,3 +132,19 @@ h2 { font-size: clamp(3.15rem, 6vw, 6.5rem); letter-spacing: -.012em; }
   cursor: pointer;
 }
 .gig-archive summary:hover { background: #19181708; }
+
+.upcoming-gig {
+  margin: 1.5rem 0 2rem;
+  padding: clamp(1.2rem, 3vw, 2.4rem);
+  border: 3px solid var(--red);
+  background: var(--ink);
+  color: var(--paper);
+}
+.upcoming-gig .label { color: var(--light-red); }
+.upcoming-gig h3 {
+  margin: .35rem 0 .45rem;
+  color: var(--paper);
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: .95;
+}
+.upcoming-gig p:last-child { margin: 0; }
