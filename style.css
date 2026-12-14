@@ -45,10 +45,10 @@ h2 { font-size: clamp(3.15rem, 6vw, 6.5rem); letter-spacing: -.012em; }
 .hero-art { position: relative; display: grid; place-items: center; overflow: hidden; min-height: 23rem; padding: 2rem; background: var(--ink); color: var(--paper); }
 .rings { display: grid; place-items: center; width: min(100%, 34rem); aspect-ratio: 1; background: repeating-radial-gradient(circle, transparent 0 14px, #b944452e 15px 16px, transparent 17px 22px); border-radius: 50%; }
 .rings img { display: block; width: 76%; height: auto; }
-.art-caption { position: absolute; bottom: 1.5rem; right: 1.6rem; color: #f6d6c6; }
-.art-caption span { padding: 0 .4rem; color: var(--light-red); }
-.band { display: flex; align-items: center; justify-content: space-around; gap: .35rem; padding: .75rem var(--gutter); background: var(--red); color: var(--paper); font: 800 clamp(.85rem, 2.1vw, 1.6rem)/1.1 var(--display); text-transform: uppercase; letter-spacing: .06em; }
-.band b { font-size: .85em; }
+
+
+.band { height: clamp(1.5rem, 3vw, 2.75rem); background: var(--red); }
+
 .section { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 6vw, 7rem); padding: clamp(3rem, 7vw, 7rem) var(--gutter); }
 .section .label, .text-link { color: var(--red); }
 .section-copy { align-self: center; max-width: 37rem; }
@@ -71,7 +71,7 @@ h2 { font-size: clamp(3.15rem, 6vw, 6.5rem); letter-spacing: -.012em; }
   h1 { font-size: clamp(3.4rem, 12vw, 6.5rem); }
   .hero-art { min-height: 0; padding-bottom: 3rem; }
   .rings { width: min(90%, 26rem); }
-  .art-caption { bottom: .85rem; }
+
 }
 @media (max-width: 380px) {
   .masthead { padding-inline: .85rem; }
