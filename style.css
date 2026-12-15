@@ -164,3 +164,11 @@ h2 { font-size: clamp(3.15rem, 6vw, 6.5rem); letter-spacing: -.012em; }
   height: auto;
   border: 1px solid currentColor;
 }
+
+.gig-event-link {
+  text-decoration-color: var(--light-red);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+.gig-event-link span { color: var(--light-red); font-size: .75em; }
+.gig-event-link:hover { color: var(--light-red); }
