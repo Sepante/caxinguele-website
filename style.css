@@ -147,3 +147,20 @@ h2 { font-size: clamp(3.15rem, 6vw, 6.5rem); letter-spacing: -.012em; }
   line-height: .95;
 }
 .upcoming-gig p:last-child { margin: 0; }
+
+.gig-poster {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: .65rem;
+  color: var(--light-red);
+  font-size: .8rem;
+  font-weight: 700;
+  text-underline-offset: .2em;
+}
+.gig-poster img {
+  display: block;
+  width: 7rem;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid currentColor;
+}
